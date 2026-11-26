@@ -60,6 +60,12 @@ cdn.oaistatic.com
 # Google Gemini
 gemini.google.com
 aistudio.google.com
+accounts.google.com
+cloudcode-pa.googleapis.com
+aiplatform.googleapis.com
+storage.googleapis.com
++.googleapis.com
+
 
 # perplexity
 perplexity.ai
