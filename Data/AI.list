@@ -66,6 +66,8 @@ aiplatform.googleapis.com
 storage.googleapis.com
 +.googleapis.com
 antigravity.google
+gemini.google
++.google
 
 # perplexity
 perplexity.ai
